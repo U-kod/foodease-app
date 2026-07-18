@@ -1,0 +1,80 @@
+.add-item-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.form-row {
+    display: flex;
+    gap: 12px;
+}
+
+.form-row input, .form-row select {
+    flex: 1;
+}
+
+.desc-input {
+    flex: 2;
+}
+
+.veg-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+    color: #555;
+    white-space: nowrap;
+}
+
+.veg-checkbox input {
+    width: auto;
+}
+
+.form-row button {
+    width: auto;
+    padding: 12px 24px;
+    margin-top: 0;
+    white-space: nowrap;
+}
+
+.action-cell {
+    display: flex;
+    gap: 12px;
+}
+
+.action-link {
+    font-size: 13px;
+    font-weight: 600;
+    color: #1976d2;
+    text-decoration: none;
+}
+
+.delete-link {
+    color: #d32f2f;
+}
+
+.review-card {
+    padding: 14px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.review-card:last-child {
+    border-bottom: none;
+}
+
+.review-name {
+    font-weight: 700;
+    font-size: 14px;
+    color: #222;
+}
+
+.review-rating {
+    font-size: 13px;
+    color: #f57c00;
+    margin: 4px 0;
+}
+
+.review-comment {
+    font-size: 13px;
+    color: #666;
+}

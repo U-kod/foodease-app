@@ -1,0 +1,32 @@
+.delivery-card {
+    background: white;
+    border-radius: 14px;
+    padding: 20px;
+    margin-bottom: 16px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+}
+
+.delivery-action-form {
+    margin-top: 14px;
+}
+
+.delivery-action-form button {
+    width: auto;
+    padding: 10px 20px;
+    margin-top: 0;
+}
+
+.deliver-btn {
+    background: #2e7d32 !important;
+}
+
+.deliver-btn:hover {
+    background: #1b5e20 !important;
+}
+
+.delivered-tag {
+    margin-top: 14px;
+    color: #2e7d32;
+    font-weight: 700;
+    font-size: 14px;
+}

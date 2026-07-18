@@ -1,0 +1,90 @@
+.empty-cart {
+    margin-top: 20px;
+    color: #888;
+    font-size: 15px;
+}
+
+.empty-cart a {
+    color: #ff5722;
+    font-weight: 600;
+}
+
+.cart-restaurant-name {
+    color: #666;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.cart-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.cart-item {
+    background: white;
+    border-radius: 12px;
+    padding: 16px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.cart-item h3 {
+    font-size: 15px;
+    color: #222;
+    margin-bottom: 4px;
+}
+
+.cart-item p {
+    font-size: 13px;
+    color: #888;
+}
+
+.cart-item-right {
+    text-align: right;
+}
+
+.subtotal {
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 4px;
+}
+
+.remove-link {
+    font-size: 12px;
+    color: #d32f2f;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.cart-total {
+    background: white;
+    border-radius: 12px;
+    padding: 18px 20px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 18px;
+    font-weight: 700;
+    color: #222;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    margin-bottom: 20px;
+}
+
+.checkout-btn {
+    display: block;
+    text-align: center;
+    background: #ff5722;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.checkout-btn:hover {
+    background: #e64a19;
+}
